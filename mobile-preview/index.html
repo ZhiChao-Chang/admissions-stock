@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>招生与教务处 · 手机预览</title><meta name="description" content="查看部门物资照片和库存。授权成员可登记领用、入库与归还。">
+<script>
+const destination = new URL("https://admissions-stock.zzc661128.workers.dev/mobile-preview/");
+const book = new URLSearchParams(location.search).get("book");
+if (book === "live" || book === "demo") destination.searchParams.set("book", book);
+location.replace(destination.href);
+</script>
+</head><body><main><h1>招生与教务处 · 手机预览</h1><a href="https://admissions-stock.zzc661128.workers.dev/mobile-preview/">进入物资仓库</a></main></body></html>
